@@ -4,14 +4,15 @@
 
 **把一本小说装进可玩世界的自托管 LLM 角色扮演引擎.**
 
-[![status](https://img.shields.io/badge/status-private%20beta-orange)](https://play.stellatrix.icu)
+![status](https://img.shields.io/badge/status-self--hosted-blue)
 [![python](https://img.shields.io/badge/python-3.12%2B-blue)](#)
 [![license](https://img.shields.io/badge/license-AGPL--3.0-blue)](./LICENSE)
-[![waitlist](https://img.shields.io/badge/waitlist-open-success)](https://play.stellatrix.icu)
 
-[落地页 / 公测预约](https://play.stellatrix.icu) · [English README](./README.md)
+[English README](./README.md) · [版本下载](https://github.com/felixchaos/rpg-roleplay-platform/releases)
 
 </div>
+
+> **托管服务说明：** 官方托管内测服务计划停止运营。开源项目及自托管部署方式不受影响。新用户请使用自托管部署。
 
 ![RPG Roleplay — 实时游戏控制台](./docs/assets/hero.png)
 
@@ -72,7 +73,7 @@ RPG Roleplay 把一本长篇小说扔进一个自托管的 LLM 驱动的 RPG 运
 
 ### 最简单 — 桌面应用(免配置,一键)
 
-不想碰命令行?下载桌面应用 —— 它**自带 PostgreSQL + Python**,一键在本机起整套服务(完全离线、数据不出本机、NSFW 自主)。也内置在线模式,直接连云端账号。
+不想碰命令行?下载桌面应用 —— 它**自带 PostgreSQL + Python**,一键在本机起整套服务(完全离线、数据不出本机、NSFW 自主)。在线模式可连接兼容的服务端。
 
 **[→ 下载 macOS / Windows(Releases)](https://github.com/felixchaos/rpg-roleplay-platform/releases)**
 
@@ -83,7 +84,7 @@ RPG Roleplay 把一本长篇小说扔进一个自托管的 LLM 驱动的 RPG 运
 
 ### 原生 iOS / iPadOS 客户端
 
-原生 SwiftUI 客户端(自带服务器地址)现在**就在本仓库 `ios/` 下**,与其余代码一样受同一份 AGPL 许可覆盖。可指向官方云端,也可指向你自部署的服务器;登录方式:手输账号密码,或**扫桌面端二维码** —— 扫自己的免密码登录码直接进号,或扫邀请链接在自部署局域网实例上注册。用 XcodeGen + Xcode 自动签名构建 —— 见 [`ios/README.md`](./ios/README.md)。目前内测中。
+原生 SwiftUI 客户端(自带服务器地址)现在**就在本仓库 `ios/` 下**,与其余代码一样受同一份 AGPL 许可覆盖。可指向自部署的服务器;登录方式:手输账号密码,或**扫桌面端二维码** —— 扫自己的免密码登录码直接进号,或扫邀请链接在自部署局域网实例上注册。用 XcodeGen + Xcode 自动签名构建 —— 见 [`ios/README.md`](./ios/README.md)。目前内测中。
 
 ### 从源码自部署 — 一条命令
 
@@ -303,7 +304,7 @@ FastAPI 后端，~30+ 个路由模块 / agents / state mixin，~2700 pytest 用�
 
 ## 贡献
 
-这是一个开源项目 — 欢迎贡献。现在可以提 issue,或在[落地页](https://play.stellatrix.icu)预约公测。
+这是一个开源项目 — 欢迎贡献。问题反馈及功能建议请通过 GitHub Issues 提交。
 
 ## 许可证
 
