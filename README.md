@@ -4,14 +4,15 @@
 
 **Self-hostable LLM RPG engine that turns a novel into a playable world.**
 
-[![status](https://img.shields.io/badge/status-private%20beta-orange)](https://play.stellatrix.icu)
+![status](https://img.shields.io/badge/status-self--hosted-blue)
 [![python](https://img.shields.io/badge/python-3.12%2B-blue)](#)
 [![license](https://img.shields.io/badge/license-AGPL--3.0-blue)](./LICENSE)
-[![waitlist](https://img.shields.io/badge/waitlist-open-success)](https://play.stellatrix.icu)
 
-[Landing & waitlist](https://play.stellatrix.icu) · [中文 README](./README.zh-CN.md)
+[中文 README](./README.zh-CN.md) · [Downloads](https://github.com/felixchaos/rpg-roleplay-platform/releases)
 
 </div>
+
+> **Hosted beta:** The official hosted service is scheduled for retirement. Self-hosted deployments and the open-source project remain available. New users should use self-hosting rather than the hosted beta.
 
 ![RPG Roleplay — live game console](./docs/assets/hero.png)
 
@@ -72,7 +73,7 @@ Four ways to play the same server: **self-hosted web** (below), the **desktop ap
 
 ### Easiest — desktop app (no setup, one click)
 
-Don't want to touch a terminal? Download the desktop app — it bundles its own PostgreSQL + Python and runs the whole stack locally with one click (fully offline, your data never leaves the machine; NSFW is on you). It also has an online mode that just connects to the cloud account.
+Don't want to touch a terminal? Download the desktop app — it bundles its own PostgreSQL + Python and runs the whole stack locally with one click (fully offline, your data never leaves the machine; NSFW is on you). Its online mode can connect to a compatible server.
 
 **[→ Download for macOS / Windows (Releases)](https://github.com/felixchaos/rpg-roleplay-platform/releases)**
 
@@ -83,7 +84,7 @@ Don't want to touch a terminal? Download the desktop app — it bundles its own 
 
 ### Native iOS / iPadOS app
 
-The native SwiftUI client (bring-your-own-server) now lives **in this repo under `ios/`** and is covered by the same AGPL license as the rest of the codebase. Point it at the official cloud or your own self-hosted server; sign in by typing your credentials or by **scanning a QR code** from the desktop app — either a passwordless login QR for your own account, or an invite link to register on a self-hosted LAN instance. Build it with XcodeGen + Xcode automatic signing — see [`ios/README.md`](./ios/README.md). Currently in beta.
+The native SwiftUI client (bring-your-own-server) now lives **in this repo under `ios/`** and is covered by the same AGPL license as the rest of the codebase. Point it at your own self-hosted server; sign in by typing your credentials or by **scanning a QR code** from the desktop app — either a passwordless login QR for your own account, or an invite link to register on a self-hosted LAN instance. Build it with XcodeGen + Xcode automatic signing — see [`ios/README.md`](./ios/README.md). Currently in beta.
 
 ### Self-host from source — one command
 
@@ -303,7 +304,7 @@ Player community (Chinese): **QQ group 584876566** — [join via QQ](https://qm.
 
 ## Contributing
 
-This is an open-source project — contributions welcome. For now, please file issues and follow the [landing page](https://play.stellatrix.icu) for the public release window.
+This is an open-source project — contributions welcome. Please use GitHub issues for bug reports and feature requests.
 
 ## License
 
